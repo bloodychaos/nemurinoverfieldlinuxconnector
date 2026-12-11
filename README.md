@@ -2,7 +2,7 @@
 Basically it's the Overfield Private Server connector for Linux. This script will modify some files to allow you to connect to Nemurin's OverField private server. The script is provided as is.
 
 # What this script does
-Basically update your hosts file to point to Nemurin's private server located at [Nemurin.moe](https://overfield-client-download.nemurin.moe/#en)
+Basically update your hosts file to point to Nemurin's private server located at [Nemurin.moe](https://overfield-client-download.nemurin.moe/#en). It will also check for your GameAssembly.dll in the OverField directory and patch it if it's unpatched. These are edited so that number-based login works.
 
 # Disclaimer
 The script was written partially by me but had Claude AI to clean up some formatting. In addition, Claude AI was used on the DLL patching as I couldn't get it to work 100% (skill issues).
