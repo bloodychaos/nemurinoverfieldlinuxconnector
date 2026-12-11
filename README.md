@@ -11,6 +11,6 @@ The script was written partially by me but had Claude AI to clean up some format
 1. Head over to [Nemurin.moe](https://overfield-client-download.nemurin.moe/#en)
 2. Scroll to "2. Full client + connection tool" and download the zip file. It's about 23 GB. 
 3. Download the Linux connector.
-4. Extract the full client zip to you desired location. Download the overfield_setup.sh to the same directory
+4. Extract the full client zip to your desired location. Download the overfield_setup.sh to the same directory.
 5. In the terminal, run `chmod +x overfield_setup.sh`
 6. Then run `overfield_setup.sh`
